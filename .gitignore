@@ -1,0 +1,19 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Executables
+*.exe
+*.out
+app
+
+# Local environment configuration
+.env
+
+# Temp directories
+temp_extracted/
+temp_build/
+
+# Original zip file
+Assignment.zip
+
